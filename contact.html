@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Manoah Bulama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="nav-container">
+      <a href="index.html" class="logo">Manoah Bulama</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html">Academic Planner</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="form-box">
+      <h1 class="page-title">Contact Me</h1>
+      <p class="page-subtitle">Have a question or collaboration proposal? Send a message below.</p>
+
+      <div class="card">
+        <div id="formSuccess" class="alert-success">
+          Your message has been successfully submitted!
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="userName">Full Name</label>
+            <input type="text" id="userName" class="form-control" placeholder="Jane Doe">
+            <span class="error-msg" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="userEmail">Email Address</label>
+            <input type="email" id="userEmail" class="form-control" placeholder="jane@example.com">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="userPhone">Phone Number</label>
+            <input type="text" id="userPhone" class="form-control" placeholder="08012345678">
+            <span class="error-msg" id="phoneError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="userMessage">Message</label>
+            <textarea id="userMessage" class="form-control" rows="4" placeholder="Write your message here..."></textarea>
+            <span class="error-msg" id="msgError"></span>
+          </div>
+
+          <button type="submit" class="btn-add" style="width: 100%;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>• MIVA Open University</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Planner | Manoah Bulama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="nav-container">
+      <a href="index.html" class="logo">Manoah Bulama</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html" class="active">Academic Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="planner-box">
+      <h1 class="page-title">Academic Task Planner</h1>
+      <p class="page-subtitle">Track your coursework deadlines and study targets.</p>
+
+      <div class="card">
+        <form id="todoForm" class="planner-form">
+          <input type="text" id="taskInput" class="planner-input" placeholder="e.g. Complete Web Dev Assignment..." required>
+          <button type="submit" class="btn-add">Add Task</button>
+        </form>
+
+        <ul id="todoList" class="task-list"></ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>• MIVA Open University</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
